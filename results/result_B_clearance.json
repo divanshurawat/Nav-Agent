@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "B",
+  "request": "Now find the route with the greatest clearance among the feasible routes.",
+  "status": "ok",
+  "preference": "clearance",
+  "constraints_applied": {
+    "start": [
+      1,
+      5,
+      2
+    ],
+    "goal": [
+      9,
+      5,
+      2
+    ],
+    "max_altitude": 4.0,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "O1",
+      "O2"
+    ]
+  },
+  "routes": [
+    {
+      "id": "R1",
+      "rank": 1,
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          5.0,
+          9.0,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 11.314,
+      "min_clearance_m": 0.707,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    },
+    {
+      "id": "R2",
+      "rank": 2,
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          6.5,
+          10.0,
+          0.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 13.635,
+      "min_clearance_m": 0.538,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    },
+    {
+      "id": "R3",
+      "rank": 3,
+      "waypoints": [
+        [
+          1.0,
+          5.0,
+          2.0
+        ],
+        [
+          3.5,
+          2.5,
+          2.5
+        ],
+        [
+          8.5,
+          2.5,
+          2.0
+        ],
+        [
+          9.0,
+          5.0,
+          2.0
+        ]
+      ],
+      "length_m": 11.145,
+      "min_clearance_m": 0.5,
+      "validation": {
+        "status": "valid",
+        "checks": {
+          "obstacle_clearance": true,
+          "bounds": true,
+          "altitude": true,
+          "distance": true
+        }
+      }
+    }
+  ],
+  "recommended_route_id": "R1",
+  "attempts": 1,
+  "max_attempts": 12,
+  "explanation": "The feasible routes with the greatest clearance are as follows:\n\n1. **Route 1**: Length $11.314\\ \\text{m}$, Minimum Clearance $0.707\\ \\text{m}$  \n2. **Route 2**: Length $13.635\\ \\text{m}$, Minimum Clearance $0.538\\ \\text{m}$  \n3. **Route 3**: Length $11.145\\ \\text{m}$, Minimum Clearance $0.5\\ \\text{m}$  \n\nEach route satisfies all constraints, and the total distinct valid count is 3. (R1 is recommended (clearance): length 11.314 m, minimum clearance 0.707 m.)"
+}

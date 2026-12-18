@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "scene_id": "C",
+  "request": "Find three routes and recommend the shortest.",
+  "status": "infeasible",
+  "preference": "shortest",
+  "constraints_applied": {
+    "start": [
+      1,
+      5,
+      2
+    ],
+    "goal": [
+      9,
+      5,
+      2
+    ],
+    "max_altitude": 9,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "wall"
+    ]
+  },
+  "routes": [],
+  "recommended_route_id": null,
+  "attempts": 2,
+  "max_attempts": 12,
+  "explanation": "The current constraints and obstacles prevent the creation of valid routes. The obstacles (wall) have already partitioned the space between the start and goal points, making it impossible to find a valid path. If you adjust the clearance or obstacles, we can re-plan. For now, no valid routes are found. (Obstacles inflated by required clearance completely partition the space between start and goal.)",
+  "shortfall": {
+    "kind": "proven",
+    "code": "WALL_SEPARATES_START_GOAL",
+    "reason": "Obstacles inflated by required clearance completely partition the space between start and goal."
+  }
+}

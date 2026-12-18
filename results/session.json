@@ -1,0 +1,63 @@
+{
+  "scene_id": "B",
+  "preference": "clearance",
+  "constraints": {
+    "bounds": {
+      "min": [
+        0,
+        0,
+        0
+      ],
+      "max": [
+        10,
+        10,
+        10
+      ]
+    },
+    "start": [
+      1,
+      5,
+      2
+    ],
+    "goal": [
+      9,
+      5,
+      2
+    ],
+    "max_altitude": 4.0,
+    "max_distance": 30,
+    "clearance": 0.5,
+    "obstacle_ids": [
+      "O1",
+      "O2"
+    ]
+  },
+  "obstacles": [
+    {
+      "id": "O1",
+      "min": [
+        4,
+        3,
+        0
+      ],
+      "max": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "id": "O2",
+      "min": [
+        4,
+        0,
+        0
+      ],
+      "max": [
+        6,
+        2,
+        9
+      ]
+    }
+  ]
+}
